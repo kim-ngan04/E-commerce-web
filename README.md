@@ -1,128 +1,164 @@
-# Nhóm 21 Web kỳ 2024.1
+# Group 21 Web 2024.1 Semester
 
-## Mục lục
-1. [Giới thiệu](#giới-thiệu)
-2. [Cài đặt và thiết lập](#cài-đặt-và-thiết-lập)
-3. [Các khái niệm cơ bản](#các-khái-niệm-cơ-bản)
-4. [Quy trình làm việc cơ bản](#quy-trình-làm-việc-cơ-bản)
-5. [Làm việc với nhánh (Branches)](#làm-việc-với-nhánh-branches)
-6. [Xử lý xung đột (Conflicts)](#xử-lý-xung-đột-conflicts)
-7. [Thực hành tốt](#thực-hành-tốt)
-8. [Tài nguyên học tập thêm](#tài-nguyên-học-tập-thêm)
-9. [Important](#Important)
+## Table of Contents
 
-## Giới thiệu
+1.  [Introduction](https://www.google.com/search?q=%23introduction)
+2.  [Installation and Setup](https://www.google.com/search?q=%23installation-and-setup)
+3.  [Basic Concepts](https://www.google.com/search?q=%23basic-concepts)
+4.  [Basic Workflow](https://www.google.com/search?q=%23basic-workflow)
+5.  [Working with Branches](https://www.google.com/search?q=%23working-with-branches)
+6.  [Handling Conflicts](https://www.google.com/search?q=%23handling-conflicts)
+7.  [Best Practices](https://www.google.com/search?q=%23best-practices)
+8.  [Additional Learning Resources](https://www.google.com/search?q=%23additional-learning-resources)
+9.  [Important](https://www.google.com/search?q=%23important)
 
-GitHub là một nền tảng lưu trữ mã nguồn và quản lý phiên bản phổ biến, sử dụng hệ thống Git. Hướng dẫn này sẽ giúp bạn bắt đầu sử dụng GitHub một cách hiệu quả trong dự án của mình.
+-----
 
-## Cài đặt và thiết lập
+## Introduction
 
-1. **Tạo tài khoản GitHub**: Truy cập [github.com](https://github.com) và đăng ký tài khoản mới.
+GitHub is a popular platform for source code hosting and version control, built on the Git system. This guide will help you get started with using GitHub effectively in your project.
 
-2. **Cài đặt Git**: 
-   - Windows: Tải và cài đặt từ [git-scm.com](https://git-scm.com)
-   - macOS: Cài đặt thông qua Homebrew bằng lệnh `brew install git`
-   - Linux: Sử dụng trình quản lý gói của bạn, ví dụ: `sudo apt-get install git`
+-----
 
-3. **Cấu hình Git**:
-   Mở terminal hoặc command prompt và chạy:
-   ```
-   git config --global user.name "Tên của bạn"
-   git config --global user.email "email@example.com"
-   ```
+## Installation and Setup
 
-## Các khái niệm cơ bản
+1.  **Create a GitHub account**: Go to [github.com](https://github.com) and sign up for a new account.
 
-- **Repository (Repo)**: Nơi lưu trữ toàn bộ lịch sử và các phiên bản của dự án.
-- **Commit**: Một bản ghi các thay đổi trong repo.
-- **Branch**: Một phiên bản độc lập của repo, cho phép phát triển song song.
-- **Pull Request (PR)**: Đề xuất merge các thay đổi từ một branch vào một branch khác.
-- **Fork**: Bản sao của một repo, thường được sử dụng để đóng góp vào dự án của người khác.
+2.  **Install Git**:
 
-## Quy trình làm việc cơ bản
+      - Windows: Download and install from [git-scm.com](https://git-scm.com)
+      - macOS: Install via Homebrew using the command `brew install git`
+      - Linux: Use your package manager, for example: `sudo apt-get install git`
 
-1. **Clone repository**:
-   ```
-   git clone https://github.com/mrbad12e/Nhom20.Web.git
-   ```
+3.  **Configure Git**:
+    Open a terminal or command prompt and run:
 
-2. **Kiểm tra trạng thái**:
-   ```
-   git status
-   ```
+    ```
+    git config --global user.name "Your Name"
+    git config --global user.email "email@example.com"
+    ```
 
-3. **Thêm các thay đổi**:
-   ```
-   git add filename
-   ```
-   hoặc thêm tất cả:
-   ```
-   git add .
-   ```
+-----
 
-4. **Commit các thay đổi**:
-   ```
-   git commit -m "Mô tả ngắn gọn về thay đổi"
-   ```
+## Basic Concepts
 
-5. **Push lên GitHub**:
-   ```
-   git push origin main
-   ```
+  - **Repository (Repo)**: A place to store the entire history and versions of a project.
+  - **Commit**: A record of changes in the repo.
+  - **Branch**: An independent version of the repo, allowing for parallel development.
+  - **Pull Request (PR)**: A proposal to merge changes from one branch into another.
+  - **Fork**: A copy of a repo, often used to contribute to someone else's project.
 
-## Làm việc với nhánh (Branches)
+-----
 
-1. **Tạo nhánh mới**:
-   ```
-   git branch ten-nhanh-moi
-   ```
+## Basic Workflow
 
-2. **Chuyển sang nhánh mới**:
-   ```
-   git checkout ten-nhanh-moi
-   ```
-   hoặc tạo và chuyển sang nhánh mới cùng lúc:
-   ```
-   git checkout -b ten-nhanh-moi
-   ```
+1.  **Clone repository**:
 
-3. **Merge nhánh**:
-   ```
-   git checkout main
-   git merge ten-nhanh-moi
-   ```
+    ```
+    git clone https://github.com/mrbad12e/Nhom20.Web.git
+    ```
 
-## Xử lý xung đột (Conflicts)
+2.  **Check status**:
 
-Khi có xung đột, Git sẽ đánh dấu trong file. Mở file, giải quyết xung đột, sau đó:
+    ```
+    git status
+    ```
 
-1. **Thêm file đã giải quyết xung đột**:
-   ```
-   git add ten-file-xung-dot
-   ```
+3.  **Add changes**:
 
-2. **Hoàn tất merge**:
-   ```
-   git commit
-   ```
+    ```
+    git add filename
+    ```
 
-## Thực hành tốt
+    or add all:
 
-1. **Commit thường xuyên**: Tạo các commit nhỏ, tập trung vào một thay đổi cụ thể.
-2. **Viết mô tả commit rõ ràng**: Mô tả ngắn gọn nhưng đầy đủ về những gì đã thay đổi và tại sao.
-3. **Sử dụng branches**: Tạo branch mới cho mỗi tính năng hoặc sửa lỗi.
-4. **Review code**: Sử dụng Pull Requests để review code trước khi merge.
-5. **Cập nhật thường xuyên**: Pull các thay đổi mới nhất từ repo chính thường xuyên.
+    ```
+    git add .
+    ```
 
-## Tài nguyên học tập thêm
+4.  **Commit changes**:
 
-- [GitHub Guides](https://guides.github.com/)
-- [Git Book](https://git-scm.com/book/en/v2)
-- [GitHub Learning Lab](https://lab.github.com/)
+    ```
+    git commit -m "Brief description of changes"
+    ```
+
+5.  **Push to GitHub**:
+
+    ```
+    git push origin main
+    ```
+
+-----
+
+## Working with Branches
+
+1.  **Create a new branch**:
+
+    ```
+    git branch new-branch-name
+    ```
+
+2.  **Switch to the new branch**:
+
+    ```
+    git checkout new-branch-name
+    ```
+
+    or create and switch at the same time:
+
+    ```
+    git checkout -b new-branch-name
+    ```
+
+3.  **Merge a branch**:
+
+    ```
+    git checkout main
+    git merge new-branch-name
+    ```
+
+-----
+
+## Handling Conflicts
+
+When there's a conflict, Git will mark it in the file. Open the file, resolve the conflict, then:
+
+1.  **Add the resolved file**:
+
+    ```
+    git add conflicted-file-name
+    ```
+
+2.  **Complete the merge**:
+
+    ```
+    git commit
+    ```
+
+-----
+
+## Best Practices
+
+1.  **Commit frequently**: Create small commits focused on a single change.
+2.  **Write clear commit messages**: A brief but full description of what was changed and why.
+3.  **Use branches**: Create a new branch for each feature or bug fix.
+4.  **Review code**: Use Pull Requests to review code before merging.
+5.  **Update often**: Pull the latest changes from the main repo frequently.
+
+-----
+
+## Additional Learning Resources
+
+  - [GitHub Guides](https://guides.github.com/)
+  - [Git Book](https://git-scm.com/book/en/v2)
+  - [GitHub Learning Lab](https://lab.github.com/)
+
+-----
 
 ## Important
-Nhóm mình sẽ chia ra làm việc trên các nhánh cá nhân riêng với những nhiệm vụ riêng theo từng tuần. Càng về cuối kỳ sẽ càng merge những đóng góp của cá nhân và merge vào nhánh chính.
 
-Tên nhánh cá nhân sẽ được đặt tên như sau: \[Tên thành viên\]_\[Nhiệm vụ\]
+Our group will be working on separate personal branches with different tasks each week. Towards the end of the semester, we will merge individual contributions into the main branch.
 
-Nhiệm vụ có thể là front-end(fe), back-end(be), v.v
+Personal branches will be named as follows: [Member Name]\_[Task]
+
+Tasks can be front-end (fe), back-end (be), etc.
